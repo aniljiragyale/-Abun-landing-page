@@ -1,0 +1,21 @@
+.integrations {
+  padding:120px 0;
+  background:linear-gradient(135deg,rgba(11,17,32,0.85) 0%,rgba(16,24,38,0.7) 100%);
+  border-top:1.5px solid rgba(79,142,247,0.1);
+  border-bottom:1.5px solid rgba(79,142,247,0.1);
+}
+.integrations-inner { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+.int-bullets { display:flex; flex-direction:column; gap:12px; margin-top:24px; }
+.int-bullet { display:flex; align-items:center; gap:12px; font-size:0.9rem; color:var(--c-text-muted); }
+.bullet-check { width:22px; height:22px; background:rgba(79,142,247,0.1); border:1px solid rgba(79,142,247,0.25); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--c-accent); font-size:0.68rem; font-weight:700; flex-shrink:0; }
+
+/* Hub visual */
+.int-visual { display:flex; align-items:center; justify-content:center; }
+.int-hub { position:relative; width:340px; height:340px; }
+.hub-center { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:80px; height:80px; background:var(--c-bg); border:1px solid rgba(79,142,247,0.22); border-radius:20px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; z-index:2; box-shadow:0 0 32px rgba(79,142,247,0.15); }
+.hub-center span { font-family:var(--font-display); font-weight:800; font-size:0.72rem; color:var(--c-text); }
+.hub-node { position:absolute; transform:translate(-50%,-50%); width:48px; height:48px; background:var(--c-bg); border:1px solid color-mix(in srgb,var(--node-color) 28%,transparent); border-radius:12px; display:flex; align-items:center; justify-content:center; z-index:2; cursor:default; transition:all 0.3s; animation:float 5s ease-in-out infinite; }
+.hub-node:hover { border-color:var(--node-color); box-shadow:0 0 16px color-mix(in srgb,var(--node-color) 18%,transparent); transform:translate(-50%,-50%) scale(1.1); }
+.hub-lines { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+
+@media(max-width:900px){ .integrations-inner{grid-template-columns:1fr;gap:48px} .int-visual{order:-1} .int-hub{width:280px;height:280px} }

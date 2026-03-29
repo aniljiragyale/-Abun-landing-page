@@ -1,0 +1,29 @@
+.cta-section {
+  padding:140px 0; position:relative; overflow:hidden;
+  background:linear-gradient(135deg,rgba(16,24,38,0.55) 0%,rgba(11,17,32,0.85) 100%);
+  border-top:1.5px solid rgba(79,142,247,0.1);
+  border-bottom:1.5px solid rgba(79,142,247,0.1);
+}
+.cta-orb { position:absolute; border-radius:50%; filter:blur(100px); pointer-events:none; animation:pulse-glow 8s ease-in-out infinite; }
+.cta-orb-1 { width:520px; height:520px; background:radial-gradient(circle,rgba(79,142,247,0.1) 0%,transparent 70%); top:-150px; left:-100px; }
+.cta-orb-2 { width:420px; height:420px; background:radial-gradient(circle,rgba(129,140,248,0.08) 0%,transparent 70%); bottom:-100px; right:-50px; animation-delay:3s; }
+
+.cta-inner { display:flex; flex-direction:column; align-items:center; text-align:center; gap:22px; position:relative; z-index:1; max-width:740px; margin:0 auto; }
+.cta-title { font-family:var(--font-display); font-size:clamp(1.9rem,3.8vw,3.3rem); font-weight:800; line-height:1.1; letter-spacing:-0.025em; }
+.cta-desc { font-size:0.98rem; color:var(--c-text-muted); line-height:1.72; max-width:540px; }
+
+.cta-perks { display:flex; flex-wrap:wrap; justify-content:center; gap:10px 22px; }
+.cta-perk { display:flex; align-items:center; gap:8px; font-size:0.83rem; color:var(--c-text-muted); }
+.cta-perk-icon { color:var(--c-accent); font-weight:700; font-size:0.7rem; width:18px; height:18px; background:rgba(79,142,247,0.1); border-radius:50%; display:flex; align-items:center; justify-content:center; }
+
+.cta-actions { display:flex; gap:14px; align-items:center; flex-wrap:wrap; justify-content:center; }
+.cta-btn { font-size:1rem; padding:16px 40px; background:linear-gradient(135deg,#4F8EF7 0%,#3B6FD4 100%); color:white; border:none; border-radius:10px; cursor:pointer; font-weight:700; transition:all 0.25s ease; box-shadow:0 4px 22px rgba(79,142,247,0.35); }
+.cta-btn:hover { transform:translateY(-3px); box-shadow:0 10px 32px rgba(79,142,247,0.48); }
+
+.cta-metrics { display:flex; gap:48px; padding-top:16px; border-top:1px solid var(--c-border); width:100%; justify-content:center; }
+.cta-metric { display:flex; flex-direction:column; align-items:center; gap:4px; }
+.cta-metric-icon { font-size:1.35rem; }
+.cta-metric-val { font-family:var(--font-display); font-size:1.75rem; font-weight:800; line-height:1; }
+.cta-metric-label { font-size:0.75rem; color:var(--c-text-dim); }
+
+@media(max-width:600px){ .cta-section{padding:80px 0} .cta-metrics{gap:22px} }
